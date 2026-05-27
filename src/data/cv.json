@@ -3,18 +3,21 @@
     "id": "portfolio-web",
     "title": "Portfolio Web",
     "description": "Pàgina web personal creada amb Astro",
-    "technologies": "Astro, HTML i CSS"
+    "technologies": "Astro, HTML i CSS",
+    "image": "/images/portfolio.jpg"
   },
   {
     "id": "app-clima",
     "title": "App del clima",
     "description": "Aplicació de meteorologia",
-    "technologies": "JavaScript i API"
+    "technologies": "JavaScript i API",
+    "image": "/images/clima.jpg"
   },
   {
     "id": "botiga-online",
     "title": "Botiga online",
     "description": "Web tipus ecommerce",
-    "technologies": "Astro i CSS"
+    "technologies": "Astro i CSS",
+    "image": "/images/tienda.jpg"
   }
 ]
